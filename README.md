@@ -60,13 +60,6 @@ Backend engineer with 1+ year of experience building scalable, event-driven syst
 - NestJS monorepo with Turborepo + pnpm workspaces
 - Stack: NestJS · TypeScript · PostgreSQL · Redis · BullMQ · DigitalOcean
 
-### Maskwatech — Indigenous Consultation Platform
-> Multi-tenant auth and onboarding platform at Synapsis Medical Technologies
-
-- Multi-account authentication (5 account types) with invite-based onboarding
-- Forced profile completion, treaty selection, and legal document signing flows
-- Stack: NestJS · TypeScript · PostgreSQL · Better Auth
-
 ---
 
 ## GitHub stats
